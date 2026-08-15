@@ -189,5 +189,6 @@ lib/
 ## License
 
 This project is created for educational purposes.
+developer raghavendra singh , Ayush bhardwaj , rishikesh singh
 
-tanay raj and aviral trivedi
+
